@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="9-loyiha(shaxruza)"/>
+        <attribute name="authors" value="USER_325_3_3"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 04:56:03 AM"/>
+        <attribute name="created" value="VVNFUl8zMjVfM18zO05VUkFERElOOzIwMjYtMTItMTg7MDQ6NTQ6MzkgQU07MjczMw=="/>
+        <attribute name="edited" value="VVNFUl8zMjVfM18zO05VUkFERElOOzIwMjYtMTItMTg7MDQ6NTY6MDMgQU07MTsyODM0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n" type="Integer" array="False" size=""/>
+            <declare name="k" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="k" expression="n*n*n"/>
+            <output expression="k" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
